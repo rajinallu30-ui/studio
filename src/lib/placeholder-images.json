@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "health-fitness",
+      "description": "A vibrant image showing a young woman joyfully exercising outdoors, perhaps jogging or doing yoga in a park, to represent health and fitness.",
+      "imageUrl": "https://images.unsplash.com/photo-1548690312-e3b507d8c110?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMGZpdG5lc3N8ZW58MHx8fHwxNzU4ODM4NDA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman fitness"
+    },
+    {
+      "id": "makeup-ideas",
+      "description": "A colorful and creative flat lay of various makeup products like brushes, palettes, and lipsticks on a clean background.",
+      "imageUrl": "https://images.unsplash.com/photo-1643168343279-3f93c2e592ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFrZXVwJTIwZmxhdGxheXxlbnwwfHx8fDE3NTg4ODI5MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup flatlay"
+    },
+    {
+      "id": "course-details",
+      "description": "An image of a university campus library with students studying, conveying a sense of higher education and learning.",
+      "imageUrl": "https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1bml2ZXJzaXR5JTIwbGlicmFyeXxlbnwwfHx8fDE3NTg3OTg4ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "university library"
+    },
+    {
+      "id": "diet-foods",
+      "description": "A bright and appetizing photo of a fresh salad with various colorful vegetables, grilled chicken, and a light vinaigrette.",
+      "imageUrl": "https://images.unsplash.com/photo-1626266798999-aa2b0c520cc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoZWFsdGh5JTIwc2FsYWR8ZW58MHx8fHwxNzU4ODI2OTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy salad"
+    },
+    {
+      "id": "pregnancy-info",
+      "description": "A tender, silhouetted photo of a pregnant woman holding her belly against a sunset backdrop, conveying hope and motherhood.",
+      "imageUrl": "https://images.unsplash.com/photo-1628533690540-c8ee40e300b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJlZ25hbnQlMjBzaWxob3VldHRlfGVufDB8fHx8MTc1ODg4MjkyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pregnant silhouette"
+    },
+    {
+      "id": "newborn-care",
+      "description": "A close-up shot of a newborn baby's tiny hand wrapped around an adult's finger, symbolizing care and connection.",
+      "imageUrl": "https://images.unsplash.com/photo-1575313844065-54dd95d788a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmV3Ym9ybiUyMGhhbmR8ZW58MHx8fHwxNzU4ODgyOTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "newborn hand"
+    }
+  ]
 }
